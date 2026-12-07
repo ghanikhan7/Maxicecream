@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   MAX ICE CREAM — Fresh Design System
+   Deep Cocoa #1B110E · Ivory #FCF8F2 · Berry #C83254 · Saffron #E9A825
+------------------------------------------------------------------- */
+@theme {
+  --color-cocoa-950: #1b110e;
+  --color-cocoa-900: #2a1b16;
+  --color-cocoa-800: #3e2922;
+  --color-cocoa-600: #6b5046;
+  --color-cocoa-400: #9c8379;
+  --color-cocoa-200: #ded3cc;
+
+  --color-ivory-50: #ffffff;
+  --color-ivory-100: #fcf8f2;
+  --color-ivory-200: #f4ece2;
+  --color-ivory-300: #e8dcd0;
+
+  --color-berry-50: #fdf2f4;
+  --color-berry-100: #fbe4e9;
+  --color-berry-500: #c83254;
+  --color-berry-600: #aa2444;
+  --color-berry-700: #8b1c37;
+
+  --color-saffron-100: #fdf3db;
+  --color-saffron-400: #e9a825;
+  --color-saffron-500: #d19114;
+
+  --color-pistachio-50: #ecf7f1;
+  --color-pistachio-600: #1d8a5a;
+
+  --color-nonveg-600: #b9382c;
+
+  --font-display: 'Fraunces Variable', ui-serif, Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-soft: 0 1px 2px rgb(27 17 14 / 0.05), 0 6px 18px -8px rgb(27 17 14 / 0.12);
+  --shadow-card: 0 2px 6px rgb(27 17 14 / 0.05), 0 12px 28px -12px rgb(27 17 14 / 0.16);
+  --shadow-float: 0 12px 32px -10px rgb(200 50 84 / 0.38);
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility font-display-hero {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.1rem, 4.8vw, 3.6rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+@utility font-display-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ivory-100 text-cocoa-950 font-sans antialiased;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-berry-500);
+    outline-offset: 2px;
+  }
+}

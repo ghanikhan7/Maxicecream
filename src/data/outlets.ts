@@ -1,0 +1,115 @@
+import type { Outlet } from '@/types'
+
+/**
+ * Eight researched Max Ice Cream outlet listings in Hyderabad.
+ * Verified street addresses are preserved where known; missing hours, phone numbers,
+ * coordinates, and delivery coverage remain null ("To be confirmed") until supplied.
+ */
+export const initialOutlets: Outlet[] = [
+  {
+    id: 'shah-ali-banda',
+    name: 'Max Ice Cream — Shah Ali Banda',
+    locality: 'Shah Ali Banda',
+    city: 'Hyderabad',
+    address: 'Dhan Bazar, near Shah Ghouse Hotel, Shah Ali Banda, Hyderabad',
+    operatingHours: null,
+    phone: null,
+    coordinates: null,
+    deliveryCoverage: null,
+    status: 'active',
+    notes: 'Also associated with celebration cakes and local dessert orders.',
+  },
+  {
+    id: 'yakuthpura-rein-bazar',
+    name: 'Max Ice Cream — Yakuthpura / Rein Bazar',
+    locality: 'Yakuthpura / Rein Bazar',
+    city: 'Hyderabad',
+    address: 'Rein Bazar Road, Yakutpura, Hyderabad, Telangana 500023',
+    operatingHours: null,
+    phone: null,
+    coordinates: null,
+    deliveryCoverage: null,
+    status: 'active',
+  },
+  {
+    id: 'saidabad',
+    name: 'Max Ice Cream — Saidabad',
+    locality: 'Saidabad',
+    city: 'Hyderabad',
+    address:
+      'Saidabad Main Road, beside Punjab National Bank, near Champapet Cross Road, Saidabad, Hyderabad, Telangana 500059',
+    operatingHours: null,
+    phone: null,
+    coordinates: null,
+    deliveryCoverage: null,
+    status: 'active',
+  },
+  {
+    id: 'phisalbanda-kanchanbagh',
+    name: 'New Max Ice Cream — Phisalbanda / Kanchanbagh',
+    locality: 'Phisalbanda / Kanchanbagh',
+    city: 'Hyderabad',
+    address:
+      'Midhani X Road, opposite SBI Bank, Phisal Banda, Mustafa Nagar, Kanchanbagh, Hyderabad, Telangana 500059',
+    operatingHours: null,
+    phone: null,
+    coordinates: null,
+    deliveryCoverage: null,
+    status: 'active',
+  },
+  {
+    id: 'max-extension',
+    name: 'Max Extension',
+    locality: 'Kanchanbagh / Falaknuma Belt',
+    city: 'Hyderabad',
+    address: null,
+    addressNote:
+      'Listed around the Kanchanbagh / Falaknuma / Baber Bagh belt, Hyderabad — exact street address to be confirmed.',
+    operatingHours: null,
+    phone: null,
+    coordinates: null,
+    deliveryCoverage: null,
+    status: 'active',
+  },
+  {
+    id: 'stone-concept-narayanguda',
+    name: 'Max Ice Cream — Stone Concept / Narayanguda',
+    locality: 'Narayanguda',
+    city: 'Hyderabad',
+    address:
+      'Shop No. G-4, Ground Floor, Mogal Mark Ratan Complex, opposite Deepak Theatre, Narayanguda Main Road, Narayanguda, Hyderabad, Telangana 500029',
+    operatingHours: null,
+    phone: null,
+    coordinates: null,
+    deliveryCoverage: null,
+    status: 'active',
+    notes: 'Central Hyderabad parlour and fast-food cafe branch.',
+  },
+  {
+    id: 'bazar-ghat-nampally',
+    name: 'New Max Ice Cream — Bazar Ghat / Nampally',
+    locality: 'Bazar Ghat / Nampally',
+    city: 'Hyderabad',
+    address:
+      'Shop No. G1, Mukarram Plaza, Bazarghat Road, Nampally, Hyderabad, Telangana 500004',
+    operatingHours: null,
+    phone: null,
+    coordinates: null,
+    deliveryCoverage: null,
+    status: 'active',
+  },
+  {
+    id: 'musheerabad',
+    name: 'Max Ice Cream and Bakers — Musheerabad',
+    locality: 'Musheerabad',
+    city: 'Hyderabad',
+    address:
+      'Main Road, Bakaram, opposite Guru Nanak Care Hospital, Musheerabad, Zamistanpur, Hyderabad, Telangana 500020',
+    operatingHours: null,
+    phone: null,
+    coordinates: null,
+    deliveryCoverage: null,
+    status: 'active',
+    notes: 'Ice cream parlour and bakery items.',
+  },
+]
